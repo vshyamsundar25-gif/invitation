@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wedding Invite</title>
+
+<link rel="stylesheet" href="css/styles.css">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<script src="libs/gsap.min.js"></script>
+<script src="libs/ScrollTrigger.min.js"></script>
+</head>
+
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <h1>Loading...</h1>
+</div>
+
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="assets/audio/bg-music.mp3">
+</audio>
+
+<button class="music-btn" onclick="toggleMusic()">🎵</button>
+
+<!-- HERO -->
+<section class="panel hero">
+  <div class="hero-inner">
+    <h1 class="reveal">Rahul & Priya</h1>
+    <p class="reveal">Are getting married</p>
+    <span class="reveal">12 December 2026</span>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="panel story">
+  <div class="content">
+    <h2 class="reveal">Our Story</h2>
+    <p class="reveal">A timeless journey of love and togetherness.</p>
+  </div>
+</section>
+
+<!-- EVENTS -->
+<section class="panel events">
+  <h2 class="reveal">Events</h2>
+
+  <div class="event-grid">
+    <div class="event reveal">Mehendi</div>
+    <div class="event reveal">Sangeet</div>
+    <div class="event reveal">Wedding</div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="panel gallery">
+  <div class="parallax">
+    <img src="assets/images/1.jpg">
+    <img src="assets/images/2.jpg">
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="panel location">
+  <h2 class="reveal">Venue</h2>
+  <a href="https://maps.google.com?q=chennai" target="_blank">Open Map</a>
+</section>
+
+<!-- RSVP -->
+<section class="panel rsvp">
+  <h2 class="reveal">RSVP</h2>
+  <button onclick="sendWhatsApp()">Confirm</button>
+</section>
+
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+
+</body>
+</html>
